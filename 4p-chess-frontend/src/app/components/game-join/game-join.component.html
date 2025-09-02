@@ -1,0 +1,18 @@
+<div class="flex-col game-selection-container">
+  <div class="flex-col align-end">
+    <app-exit-button (close)="onExit()"></app-exit-button>
+  </div>
+  <div>
+    <form class="flex-col gap-medium">
+    <label for="gameId">Game ID:</label>
+    <input
+      class="standard-input"
+      id="gameId"
+      name="gameId"
+      type="text"
+      required
+    />
+    <button class="standard-button" type="submit">Join Game</button>
+  </form>
+  </div>
+</div>

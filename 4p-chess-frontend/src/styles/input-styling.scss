@@ -1,0 +1,13 @@
+.standard-input {
+  padding: var(--padding-med, 8px);
+  border: 1.5px solid #888;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+
+  &:focus {
+    border-color: #1976d2;
+    background-color: #f5faff;
+  }
+}

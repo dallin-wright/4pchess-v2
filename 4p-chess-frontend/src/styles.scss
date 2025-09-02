@@ -1,0 +1,58 @@
+/* You can add global styles to this file, and also import other style files */
+@use './styles/global-styling' as *;
+@use './styles/button-styling' as *;
+@use './styles/input-styling' as *;
+
+// Animations
+@use './styles/animations/fade-in' as *;
+@use './styles/animations/dropdown' as *;
+
+:root{
+  --padding-small: 4px;
+  --padding-med: 8px;
+  --padding-large: 16px;
+
+  --margin-small: 4px;
+  --margin-med: 8px;
+  --margin-large: 16px;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.gap-medium {
+  gap: 1rem;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.align-end{
+  align-items: flex-end;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.w-full {
+  width: 100%;
+}
+
+

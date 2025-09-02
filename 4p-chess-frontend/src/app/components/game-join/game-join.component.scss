@@ -1,0 +1,13 @@
+:host{
+  margin: var(--margin-small);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.game-selection-container {
+  border: 2px solid black;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 90%;
+}

@@ -1,0 +1,26 @@
+<div class="w-full flex-col justify-center align-center">
+  <div class="game-selection-container flex-col justify-center align-center">
+    <h1>Game Selection</h1>
+    <p>Find or Create a New Game</p>
+    <div class="flex-row gap-medium">
+      <button class="standard-button" (click)="handleCreateNewGame()">
+        Create New Game
+      </button>
+      <button class="standard-button" (click)="handleJoinGame()">
+        Join Game
+      </button>
+    </div>
+  </div>
+
+  @if (creatingNewGame()) {
+  <div class="">
+    <app-game-create-new></app-game-create-new>
+  </div>
+  } @if (joiningGame()) {
+
+  <app-game-join
+    class="fade-in dropdown-enter"
+    (exit)="handleJoinGame(true)"
+  ></app-game-join>
+  }
+</div>

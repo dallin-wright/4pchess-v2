@@ -1,0 +1,14 @@
+/* Fade-in animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Apply fade-in to elements */
+.fade-in {
+  animation: fadeIn 0.3s ease-out;
+}

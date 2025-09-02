@@ -1,0 +1,15 @@
+.exit-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.3s ease;
+  font-size: xx-large;
+
+  &:hover {
+    color: gray;
+  }
+}
